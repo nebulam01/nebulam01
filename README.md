@@ -39,4 +39,4 @@ Interactive browser-based engineering tools developed in Python (Google Colab, G
 
 ---
 
-> **Hardware, CAD & FEA Portfolio:** Mechanical design models, structural/thermal analysis reports, and electronics documentation are available in the Experience & Projects sections of my [LinkedIn Profile](https://www.linkedin.com/).
+> **Hardware, CAD & FEA Portfolio:** Mechanical design models, structural/thermal analysis reports, and electronics documentation are available in the Experience & Projects sections of my [LinkedIn Profile](https://www.linkedin.com/in/seyma-nur-yorulmaz-86b6791b9/).
