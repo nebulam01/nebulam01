@@ -19,7 +19,7 @@ Interactive browser-based engineering tools developed in Python (Google Colab, G
 * **Orbital Decay Simulator & Satellite Design Constraints:** LEO atmospheric drag trajectory modeling and lifetime trade-offs across solar activity levels.
 * **CubeSat Mission Architecture Planner:** Payload selection, orbital period modeling, and daily data generation vs. ground-station downlink budgeting.
 * **Communications Satellite Orbit & Pattern Analysis Studio:** `SGP4` TLE parser and orbital regime/pattern discovery tool for CelesTrak satellite groups.
-* **Public-Data Ground-Station Dashboard & 7-Day Ground-Track Calculator:** `Skyfield` & `SGP4` pass window (AOS/LOS) and 7-day subpoint lat/lon schedule tools. *(2 related notebooks)*
+* **Public-Data Ground-Station Dashboard & 7-Day Ground-Track Calculator:** `Skyfield` & `SGP4` pass window (AOS/LOS) and 7-day subpoint lat/lon schedule tools.
 
 ---
 
@@ -27,7 +27,7 @@ Interactive browser-based engineering tools developed in Python (Google Colab, G
 * **Aircraft Pitch PID Controller & Bad-Tuning Explorer:** Closed-loop pitch control simulator demonstrating gain mis-tuning effects ($K_p, K_i, K_d$).
 * **IMU Attitude Indicator — Drift, Noise & Calibration Lab:** Gyro bias drift simulation and Complementary Filter attitude estimation.
 * **Flight Telemetry Decision Dashboard:** Sensor threshold monitoring with automated flight-envelope safety decisions (RTH, G-load alerts).
-* **Model Glider Low-Cost Data Logger & Acceleration Analyzer:** Time-series flight logging (CSV export) and predicted vs. measured vertical load ([g]) comparison. *(2 related notebooks)*
+* **Model Glider Low-Cost Data Logger & Acceleration Analyzer:** Time-series flight logging (CSV export) and predicted vs. measured vertical load ([g]) comparison. 
 
 ---
 
@@ -35,7 +35,7 @@ Interactive browser-based engineering tools developed in Python (Google Colab, G
 * **Lightweight Truss Wing — 2D Failure & Buckling Tester:** 2D direct stiffness solver evaluating tensile yield and Euler column buckling across truss topologies.
 * **Sandwich Panels — Core Patterns & Stiffness vs. Weight:** Bending stiffness ($EI_{eq}$) vs. weight optimization across Honeycomb, Corrugated, Truss, and Foam cores.
 * **Beam Strength-to-Weight Interactive Analyzer:** Equal-mass cross-section comparison (Solid, Hollow Box, I-Beam, C-Channel) under bending loads.
-* **Column Buckling & Small Structure Vibration Rig:** Axial Euler buckling validation and modal frequency sweep / resonance peak identification. *(2 related notebooks)*
+* **Column Buckling & Small Structure Vibration Rig:** Axial Euler buckling validation and modal frequency sweep / resonance peak identification. 
 
 ---
 
