@@ -36,3 +36,7 @@ Interactive browser-based engineering tools developed in Python (Google Colab, G
 * **Sandwich Panels — Core Patterns & Stiffness vs. Weight:** Bending stiffness ($EI_{eq}$) vs. weight optimization across Honeycomb, Corrugated, Truss, and Foam cores.
 * **Beam Strength-to-Weight Interactive Analyzer:** Equal-mass cross-section comparison (Solid, Hollow Box, I-Beam, C-Channel) under bending loads.
 * **Column Buckling & Small Structure Vibration Rig:** Axial Euler buckling validation and modal frequency sweep / resonance peak identification. *(2 related notebooks)*
+
+---
+
+> **Hardware, CAD & FEA Portfolio:** Mechanical design models, structural/thermal analysis reports, and electronics documentation are available in the Experience & Projects sections of my [LinkedIn Profile](https://www.linkedin.com/).
